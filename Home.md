@@ -6,6 +6,6 @@ Foi uma correria insana, mas valeu o esforço, pois aprendi muito!!
 
 Proffy está dividido em:
 
-* server
-* web
-* mobile
+* [server](https://github.com/evertonfm/NLW-2-proffy-server)
+* [web](https://github.com/evertonfm/NLW-2-proffy-web)
+* [mobile](https://github.com/evertonfm/NLW-2-proffy-mobile)
